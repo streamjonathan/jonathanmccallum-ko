@@ -28,8 +28,8 @@ description: "예수님이 말씀하셨어요. '가라 네 믿은 대로 될지�
 
 계속 읽어 보세요:
 
+- [백부장의 하인: 말씀만 하세요 — Matthew 8:5-13](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-centurions-servant/)
 - [가나안 여인: 개들도 주인의 상에서 떨어지는 부스러기를 먹나이다](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-canaanite-woman/)
 - [종 되신 왕 — 제자들의 발을 씻기신 분](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-servant-king/)
 - [용서하지 않는 종: 많이 용서받고 조금도 용서하지 않다](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [지붕을 통해 내려온 중풍병자: 그들이 내려 주었다](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [고침 받은 나병 환자: 내가 원하노라](https://jonathanmccallum-ko.pages.dev/2026/11/24/the-leper-healed/)
